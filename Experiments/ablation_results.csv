@@ -1,0 +1,5 @@
+,Precision,Recall,F1,AUPRC,Brier
+Original Hybrid,1.0,1.0,1.0,1.0,0.029958948767104508
+Simple Dataset Quality,1.0,1.0,1.0,1.0,0.02929866242941061
+Transaction-Level Quality,0.0,0.0,0.0,1.0,0.0029501755847676486
+Learned Quality + Calibration,0.0,0.0,0.0,0.9195722783106361,0.0017050268787788816

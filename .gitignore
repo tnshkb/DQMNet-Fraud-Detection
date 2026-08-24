@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Virtual environments
+.venv/
+venv/
+.env/
+
+# Data files (too large for GitHub)
+data/raw/creditcard.csv
+data/raw/paysim.csv
+data/raw/paysim_processed.csv
+
+# Models (too large)
+models/*.pkl
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

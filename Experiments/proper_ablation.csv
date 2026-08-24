@@ -1,0 +1,31 @@
+Condition,Config,F1,AUPRC,Recall
+Clean,RF only,0.8022,0.8028,0.7374
+Clean,RF + IF,0.7917,0.7697,0.7677
+Clean,RF + IF + TQE,0.7624,0.7638,0.697
+Clean,RF + IF + TQE + Gamma,0.7624,0.7638,0.697
+Clean,RF + IF + TQE + QASE,0.6218,0.4986,0.6061
+Clean,Full DQMNet,0.6218,0.3934,0.6061
+5% Corrupt,RF only,0.7933,0.7908,0.7172
+5% Corrupt,RF + IF,0.7957,0.7647,0.7475
+5% Corrupt,RF + IF + TQE,0.7143,0.6731,0.6061
+5% Corrupt,RF + IF + TQE + Gamma,0.7143,0.6731,0.6061
+5% Corrupt,RF + IF + TQE + QASE,0.5918,0.5048,0.5859
+5% Corrupt,Full DQMNet,0.5714,0.3811,0.5253
+10% Corrupt,RF only,0.7614,0.785,0.6768
+10% Corrupt,RF + IF,0.7831,0.7604,0.7475
+10% Corrupt,RF + IF + TQE,0.6584,0.6093,0.5354
+10% Corrupt,RF + IF + TQE + Gamma,0.6584,0.6093,0.5354
+10% Corrupt,RF + IF + TQE + QASE,0.5922,0.4645,0.6162
+10% Corrupt,Full DQMNet,0.5193,0.35,0.4747
+20% Corrupt,RF only,0.763,0.7827,0.6667
+20% Corrupt,RF + IF,0.7914,0.7589,0.7475
+20% Corrupt,RF + IF + TQE,0.5621,0.4917,0.4343
+20% Corrupt,RF + IF + TQE + Gamma,0.5621,0.4917,0.4343
+20% Corrupt,RF + IF + TQE + QASE,0.5816,0.4946,0.5758
+20% Corrupt,Full DQMNet,0.4706,0.3992,0.3636
+Drift,RF only,0.6316,0.548,0.4848
+Drift,RF + IF,0.6707,0.589,0.5556
+Drift,RF + IF + TQE,0.6316,0.5494,0.4848
+Drift,RF + IF + TQE + Gamma,0.6316,0.5494,0.4848
+Drift,RF + IF + TQE + QASE,0.1788,0.1272,0.3838
+Drift,Full DQMNet,0.1859,0.0821,0.3737
